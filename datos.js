@@ -81,6 +81,26 @@ window.DATOS = {
       "t_en": "",
       "d": "",
       "d_en": "",
+      "img": "obras/obra-15.jpg",
+      "mini": "obras/obra-15-p.jpg",
+      "ancho": 1273,
+      "alto": 1800
+    },
+    {
+      "t": "",
+      "t_en": "",
+      "d": "",
+      "d_en": "",
+      "img": "obras/obra-16.jpg",
+      "mini": "obras/obra-16-p.jpg",
+      "ancho": 1273,
+      "alto": 1800
+    },
+    {
+      "t": "",
+      "t_en": "",
+      "d": "",
+      "d_en": "",
       "img": "obras/obra-01.jpg",
       "mini": "obras/obra-01-p.jpg",
       "ancho": 1286,
@@ -116,6 +136,26 @@ window.DATOS = {
       "mini": "obras/obra-06-p.jpg",
       "ancho": 1272,
       "alto": 678
+    },
+    {
+      "t": "",
+      "t_en": "",
+      "d": "",
+      "d_en": "",
+      "img": "obras/obra-17.jpg",
+      "mini": "obras/obra-17-p.jpg",
+      "ancho": 1273,
+      "alto": 1800
+    },
+    {
+      "t": "",
+      "t_en": "",
+      "d": "",
+      "d_en": "",
+      "img": "obras/obra-18.jpg",
+      "mini": "obras/obra-18-p.jpg",
+      "ancho": 1273,
+      "alto": 1800
     },
     {
       "t": "",
